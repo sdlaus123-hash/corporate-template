@@ -12,7 +12,7 @@ export default function AboutPage() {
           className="object-cover rounded-md"
         />
         <div className="absolute inset-0 bg-text-primary/50 flex flex-col justify-center items-center text-center px-4">
-          <h1 className="text-bg-primary text-4xl md:text-6xl font-extrabold mb-4">Welcome to Our Company</h1>
+          <h1 className="text-bg-primary text-4xl md:text-6xl font-extrabold mb-4">私たちについて</h1>
           <p className="text-bg-primary/90 text-lg md:text-2xl max-w-2xl">
             Delivering innovative solutions with quality and dedication. We value our clients and their success.
           </p>
